@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "in6.pixelnodes.fun:19136/api/:path*"
+      "destination": "lw9z8rdx1n.apps.bot-hosting.cloud:25675/api/:path*"
     },
     {
       "source": "/(.*)",
