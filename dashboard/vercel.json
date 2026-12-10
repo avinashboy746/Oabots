@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "lw9z8rdx1n.apps.bot-hosting.cloud:25675/api/:path*"
+      "destination": "bravo.aspecthosting.eu:25745/api/:path*"
     },
     {
       "source": "/(.*)",
